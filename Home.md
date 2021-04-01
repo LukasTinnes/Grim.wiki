@@ -26,13 +26,13 @@ Node-Types:
 - Arithmetic XOR, ADD, SUB, MUL, DIV, MOD
 
 Bildtyp:
-2d Arrays [[[1, 1, 1],[2, 2, 2] [[1,2,3,4,5,6,]] [[1,2,2,3,3]], [[1,2,3,2,1,3,1,2,3]]
-
-g’ = initial() for t in zeiteinheiten: nextstep(g)
-Ein Schritt im Graph:
-G ist Graph
-G’ = G.copy()
-for statenode in G’:
-statenode inputs in G.
-Update output in G’
-G = G’
+> 2d Arrays [[[1, 1, 1],[2, 2, 2] [[1,2,3,4,5,6,]] [[1,2,2,3,3]], [[1,2,3,2,1,3,1,2,3]]
+>
+> g’ = initial() for t in zeiteinheiten: nextstep(g)
+> Ein Schritt im Graph:
+> G ist Graph
+> G’ = G.copy()
+> for statenode in G’:
+> statenode inputs in G.
+> Update output in G’
+> G = G’
