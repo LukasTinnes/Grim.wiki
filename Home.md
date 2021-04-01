@@ -28,6 +28,9 @@ Node-Types:
 Bildtyp:
 > 2d Arrays [[[1, 1, 1],[2, 2, 2] [[1,2,3,4,5,6,]] [[1,2,2,3,3]], [[1,2,3,2,1,3,1,2,3]]
 >
+
+
+```{r, tidy=FALSE, eval=FALSE, highlight=FALSE }
 > g’ = initial() for t in zeiteinheiten: nextstep(g)
 > Ein Schritt im Graph:
 > G ist Graph
@@ -36,3 +39,5 @@ Bildtyp:
 > statenode inputs in G.
 > Update output in G’
 > G = G’
+
+```
